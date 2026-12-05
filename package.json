@@ -37,7 +37,7 @@
   "dependencies": {
     "@supabase/supabase-js": "2.110.6",
     "lucide-react": "1.24.0",
-    "next": "16.2.11",
+    "next": "16.5.0",
     "react": "19.2.7",
     "react-dom": "19.2.7"
   },
@@ -53,14 +53,14 @@
     "@vitest/coverage-v8": "4.1.10",
     "axe-core": "4.12.1",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.2.10",
-    "sharp": "0.35.3",
+    "eslint-config-next": "16.5.0",
+    "sharp": "0.35.5",
     "typescript": "6.0.3",
     "vitest": "4.1.10"
   },
   "overrides": {
     "nanoid": "3.3.18",
     "postcss": "8.5.26",
-    "sharp": "0.35.3"
+    "sharp": "0.35.5"
   }
 }
